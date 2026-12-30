@@ -27,7 +27,7 @@ The following quality control metrics are extracted from each MinKNOW raw QC rep
 | Weighted Average Median Translocation Speed Over Time | Average median number of bases passing through each channel per second over the course of the run, weighted by the number of translocation events at each time point |
 | Starting Median Q Score | Median basecalling quality (Q) score of reads collected by first measurment |
 | Average Median Q Score Over Time | Average median basecalling quality (Q) score of reads collected over the course of the run |
-| Weighted Average Median Translocation Speed Over Time | Average median basecalling quality (Q) score of reads collected over the course of the run, weighted by the number of reads at each time point |
+| Weighted Average Median Q Score Over Time | Average median basecalling quality (Q) score of reads collected over the course of the run, weighted by the number of reads at each time point |
 | Passed Bases (Gb) | Total gigabases (Gb) of reads above the per read average Q score filter (Q8 for fast, Q9 for high-accuracy, and Q10 for super-accurate basecalling) |
 | Failed Bases (Gb) | Total gigabases (Gb) of reads below the per read average Q score filter (Q8 for fast, Q9 for high-accuracy, and Q10 for super-accurate basecalling) |
 | Passed Reads (M) | Total number of reads in millions above the per read average Q score filter (Q8 for fast, Q9 for high-accuracy, and Q10 for super-accurate basecalling) |
